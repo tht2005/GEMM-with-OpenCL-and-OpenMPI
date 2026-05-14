@@ -1,0 +1,7 @@
+#pragma once
+
+#include <string>
+
+const static std::string MATMUL_SOURCE = R"CLC(
+@MATMUL_SOURCE@
+)CLC";
